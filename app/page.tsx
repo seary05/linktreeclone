@@ -1,8 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-// 1. The Data: Easy to update later.
-// You can add your "Teh Ceret" or "SyncSpace" links here.
 const links = [
   { name: "My Portfolio", url: "https://github.com/seary05", icon: "💻" },
   { name: "LinkTree Clone", url: "#", icon: "🚀" },
@@ -12,19 +10,18 @@ const links = [
 
 export default function Home() {
   return (
-    // Main Container: Centered, dark background
     <main className="flex min-h-screen flex-col items-center justify-center bg-gray-900 p-4 text-white">
       
       {/* Profile Section */}
       <div className="mb-8 text-center">
         <div className="mx-auto h-24 w-24 overflow-hidden rounded-full border-2 border-blue-500">
-           {/* Replace with your actual image path or a placeholder */}
            <Image 
-             src="/profile.jpeg" 
+             src="/tim1.png" 
              alt="Profile" 
              width={96} 
              height={96} 
              className="h-full w-full object-cover"
+             unoptimized
            />
         </div>
         <h1 className="mt-4 text-2xl font-bold">Muhammad Al Ghiffary Razan</h1>
